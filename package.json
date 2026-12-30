@@ -73,7 +73,7 @@
   "resolutions": {
     "postcss": "^8.5.23",
     "sharp": "^0.35.5",
-    "tar": "^8.1.2",
+    "tar": "^8.1.9",
     "@storybook/builder-webpack5/webpack-dev-middleware": "^7.4.6"
   }
 }
